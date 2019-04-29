@@ -10,3 +10,6 @@ Welcome to the html_lesson wiki!
 # DOCTYPE宣言（Document Type Definition、DTD、文書型宣言）
 文書がHTML5で作成されたものであることを宣言するために、 文書の先頭（<html>タグよりも上）に記述する。
 `<!DOCTYPE html>`
+
+# faviconの作り方
+https://ao-system.net/alphaicon/
